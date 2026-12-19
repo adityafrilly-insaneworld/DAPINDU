@@ -1,0 +1,17 @@
+{
+  "name": "DAPINDU Data Pintar Posyandu",
+  "short_name": "DAPINDU",
+  "description": "Sistem Informasi Manajemen Posyandu Balita dan Lansia Terintegrasi",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0ea5e9",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "assets/LOGO%20DAPINDU.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
